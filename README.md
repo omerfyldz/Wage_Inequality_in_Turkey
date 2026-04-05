@@ -1,6 +1,6 @@
 # Wage Inequality in Turkey: An Econometric Analysis 
 
-This repository accompanies the paper **“Wage Inequality in Turkey: An Econometric Analysis” .
+This repository accompanies the paper “Wage Inequality in Turkey: An Econometric Analysis" .
 
 ## Important: Restricted-access data (no data/code published)
 
