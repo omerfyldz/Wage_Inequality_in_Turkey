@@ -1,6 +1,6 @@
-# Wage Inequality in Turkey: An Econometric Analysis (Fall 2024)
+# Wage Inequality in Turkey: An Econometric Analysis 
 
-This repository accompanies the paper **“Wage Inequality in Turkey: An Econometric Analysis” (Fall 2024)**.
+This repository accompanies the paper **“Wage Inequality in Turkey: An Econometric Analysis” .
 
 ## Important: Restricted-access data (no data/code published)
 
@@ -50,9 +50,9 @@ The paper emphasizes persistent inequality associated with:
 - **Labor market segmentation** (e.g., formal vs informal employment)
 - **Regional disparities**
 
-It also notes that **gender wage premiums appear minimal in recent data** (as reported in the paper).
+It also notes that **gender wage premiums appear minimal in recent data** .
 
-### Key findings (high-level)
+### Key findings 
 
 - Wage inequality: **Gini ≈ 0.41**
 - Education premium: **≈ 1.65×**
@@ -60,18 +60,6 @@ It also notes that **gender wage premiums appear minimal in recent data** (as re
 - Informality gap: **informal workers earn ~50% of formal-sector wages**
 - International comparison: Turkey’s **variance of log wages ≈ 0.63**, exceeding most developed economies’ current levels, with a **declining trend over the past two decades**
 
-## What is (and is not) included here
-
-- Included: the **paper PDF** and this **high-level project description**.
-- Not included: **microdata**, **cleaned datasets**, **regression outputs built from restricted records**, and **reproduction code**.
-
-If you are authorized to use TurkStat microdata under your own agreement, you can still use this repository as a reference for the study’s scope, variables, and reported summary statistics.
-
-## Citation
-
-If you reference this work, please cite the paper:
-
-- *Wage Inequality in Turkey: An Econometric Analysis* (Fall 2024)
 
 ## Contact / access requests
 
